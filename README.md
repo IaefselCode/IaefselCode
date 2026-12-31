@@ -100,3 +100,12 @@ I'm a Full-Stack Software Engineer from 🇹🇿 Tanzania passionate about build
 </p> -->
 
 
+<p align="center"><a href="https://github.com/IaefselCode?tab=repositories&amp;sort=stargazers"><img src="https://prettygit.com/api/card?type=languages&username=IaefselCode&theme=mono&v=12" alt="Top languages" width="100%" /></a></p>
+
+<p align="center"><a href="https://github.com/IaefselCode?tab=overview"><img src="https://prettygit.com/api/card?type=activity&username=IaefselCode&theme=mono&v=12" alt="Contribution activity" width="100%" /></a></p>
+
+<p align="center"><a href="https://github.com/IaefselCode?tab=repositories"><img src="https://prettygit.com/api/card?type=projects&username=IaefselCode&theme=mono&count=4&v=12" alt="Projects" width="100%" /></a></p>
+
+<p align="right"><sub>Made with <a href="https://prettygit.com">PrettyGit</a></sub></p>
+
+
